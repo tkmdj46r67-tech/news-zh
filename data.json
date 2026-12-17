@@ -1,5 +1,261 @@
 [
   {
+    "title": "美国参议院通过法案 拟全面禁止中国汽车进入美国",
+    "link": "https://www.zaobao.com.sg/news/world/story20261217-10166886",
+    "pubDate": "2026-12-17T03:25:35.000Z",
+    "category": "Supply Chain",
+    "subheading": "最新",
+    "firstParagraph": "美国参议院星期三（12月16日）一致通过一项法案，拟以国家和经济安全为由，全面禁止中国汽车进入美国市场。这项法案若最终生效，比亚迪等中国汽车制造商将被排除在美国市场之外。"
+  },
+  {
+    "title": "亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管",
+    "link": "https://www.zaobao.com.sg/news/world/story20261217-10166737",
+    "pubDate": "2026-12-17T02:53:23.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "美国总统特朗普说，亚马逊和微软将签署白宫提出的超级智能协议，承诺加强人工智能（AI）安全管理。"
+  },
+  {
+    "title": "国家太空领域“两个中心”挂牌运行",
+    "link": "http://finance.people.com.cn/n1/2026/1217/c1004-40853237.html",
+    "pubDate": "2026-12-17T02:11:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "新华社北京12月17日电（记者李国利、刘艺）我国国家太空安全应急处置控制中心和国家空间目标监视中心近日正式挂牌运行。"
+  },
+  {
+    "title": "加拿大情报局称面临俄中伊安全威胁 却未提印度",
+    "link": "https://www.zaobao.com.sg/news/world/story20261217-10166484",
+    "pubDate": "2026-12-17T02:07:46.000Z",
+    "category": "Foreign Policy",
+    "subheading": "最新",
+    "firstParagraph": "加拿大情报机构负责人星期三说，加拿大正面临来自俄罗斯、中国和伊朗日益增加的安全威胁，但未提及印度。此前，加拿大前总理特鲁多曾指控印度参与2023年暗杀一名加拿大锡克教分离主义人士的行动。"
+  },
+  {
+    "title": "依法惩处职务犯罪洗钱 最高法发布典型案例",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40853235.html",
+    "pubDate": "2026-12-17T02:06:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "新华社北京12月17日电（记者孙鹏程）最高人民法院12月17日发布一批依法惩处洗钱犯罪典型案例，涵盖职务犯罪洗钱、利用虚拟货币洗钱等高发领域和新类型犯罪。"
+  },
+  {
+    "title": "国家太空领域“两个中心”挂牌运行",
+    "link": "http://finance.people.com.cn/n1/2026/1217/c1004-40853230.html",
+    "pubDate": "2026-12-17T02:01:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "新华社快讯：我国国家太空安全应急处置控制中心和国家空间目标监视中心近日正式挂牌运行。"
+  },
+  {
+    "title": "德国社民党提名海尔与施韦西格 搭档竞选联合主席",
+    "link": "https://www.zaobao.com.sg/news/world/story20261217-10166345",
+    "pubDate": "2026-12-17T01:41:52.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "德国中左翼社会民主党星期三提名前劳工部长海尔（Hubertus Heil）与梅克伦堡-前波美拉尼亚州州长施韦西格（Manuela Schwesig）搭档竞选党联合主席。虽然提名过程一度面对党内阻力，但最终获得通过。"
+  },
+  {
+    "title": "美国众议院民主党支持加强AI监管 主张强制安全测试",
+    "link": "https://www.zaobao.com.sg/news/world/story20261217-10166226",
+    "pubDate": "2026-12-17T00:48:45.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "美国众议院民主党领袖杰弗里斯星期三说，他支持对人工智能（AI）模型进行强制性独立安全测试，并禁止企业利用AI和个人数据对消费者实行差别定价。这些原则将成为民主党明年推动人工智能立法的依据。"
+  },
+  {
+    "title": "Anthropic洽谈筹资170亿美元 拟向英伟达购买晶片",
+    "link": "https://www.zaobao.com.sg/news/world/story20261217-10166037",
+    "pubDate": "2026-12-16T23:34:58.000Z",
+    "category": "Infrastructure",
+    "subheading": "最新",
+    "firstParagraph": "知情人士透露，美国人工智能公司Anthropic正洽谈筹集约170亿美元（约218亿新元），用于向英伟达购买晶片。这项融资属于英伟达规模达5000亿美元的人工智能基础设施融资计划。"
+  },
+  {
+    "title": "特朗普与习近平谈晶片合作 称双方讨论AI安全护栏",
+    "link": "https://www.zaobao.com.sg/news/world/story20261217-10166000",
+    "pubDate": "2026-12-16T23:21:51.000Z",
+    "category": "Supply Chain",
+    "subheading": "最新",
+    "firstParagraph": "美国总统特朗普说，他与中国国家主席习近平讨论了晶片和人工智能（AI）安全合作。两人星期二在美国佛罗里达州会晤时，也谈及伊朗、贸易及朝鲜问题。"
+  },
+  {
+    "title": "卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国",
+    "link": "https://www.zaobao.com.sg/news/world/story20261217-10165979",
+    "pubDate": "2026-12-16T23:15:22.000Z",
+    "category": "Supply Chain",
+    "subheading": "最新",
+    "firstParagraph": "美国商务部长卢特尼克星期四将出席参议院银行委员会听证会，接受两党议员质询。议员预计将追问商务部如何执行对华先进晶片出口管制，以及英伟达晶片涉嫌被转运至中国一事。卢特尼克与英伟达首席执行官黄仁勋的关系，也将成为听证会焦点。"
+  },
+  {
+    "title": "刑事诉讼法第四次修改有何亮点？",
+    "link": "http://politics.people.com.cn/n1/2026/1217/c461001-40852841.html",
+    "pubDate": "2026-12-16T22:25:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "刑事诉讼法迎来第四次修改——11月2日，刑事诉讼法修正草案（以下简称“草案”）提请十四届全国人大常委会第二十五次会议初次审议。"
+  },
+  {
+    "title": "治理AI“换脸”要打好组合拳",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852838.html",
+    "pubDate": "2026-12-16T22:25:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "对盗刷、诈骗、非法买卖人脸信息的不法分子，必须露头就打，依法严惩，让违法成本远高于违法收益"
+  },
+  {
+    "title": "陪诊代办发生纠纷，侵权责任如何承担？",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852839.html",
+    "pubDate": "2026-12-16T22:25:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "近年来，面对患者异地求医、陪伴就医的现实需求，陪诊代办服务逐渐兴起，服务范围涵盖代约挂号、陪诊陪检、送取报告、代办问诊等，为患者提供了便利。"
+  },
+  {
+    "title": "尚长荣：把戏曲传承的接力棒稳稳地递下去",
+    "link": "http://ent.people.com.cn/n1/2026/1217/c1012-40852845.html",
+    "pubDate": "2026-12-16T22:25:00.000Z",
+    "category": "Climate",
+    "subheading": "",
+    "firstParagraph": "习近平总书记在中国文联十二大、中国作协十一大开幕式上勉励文艺工作者更好担负职责和使命，为建设社会主义文化强国、铸就中华文化新辉煌作出新的更大贡献。讲话中有一段话我听得格外入神：“遵循规律、优化环境，促进文艺领域人才辈出。”我是戏曲阵营一名超龄服役的“老兵”，在舞台上摸爬滚打已近八十载了，一路走来，从学戏、演戏再到教戏，时代滚滚向前、社会日新月异，戏曲的舞台也在变，但戏曲人才的培养，万变不离其宗，始终绕不开的就是这两点根基——尊重艺术规律，厚植育人环境。"
+  },
+  {
+    "title": "福建海丝法务区化解企业出海难题",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852837.html",
+    "pubDate": "2026-12-16T22:25:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "自2021年11月启动以来，福建海丝法务区厦门、福州、泉州3个片区集聚了法务等相关企业超过4000家。产品在海外被“山寨”，如何积极维权？企业出海的法律风险，怎么才能规避？这些问题都能在海丝法务区里找到答案。"
+  },
+  {
+    "title": "首次全国检察机关知识产权检察工作会议召开",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852821.html",
+    "pubDate": "2026-12-16T22:24:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "本报西安12月16日电 （记者倪弋）全国检察机关知识产权检察工作会议16日在陕西西安召开。这是最高人民检察院首次召开知识产权检察工作会议，部署当前和今后一个时期知识产权检察工作，要求统筹发挥刑事、民事、行政、公益诉讼检察职能，深化综合履职，为加快建设知识产权强国提供有力司法保障。"
+  },
+  {
+    "title": "中国民航局：充电宝上飞机新规将留合理过渡期",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852827.html",
+    "pubDate": "2026-12-16T22:24:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》日前引发关注。针对相关疑问，中国民航局作出回应。"
+  },
+  {
+    "title": "法治护航旅游业发展持续向好",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852819.html",
+    "pubDate": "2026-12-16T22:24:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "7月10日，黑龙江省抚远市，全国人大常委会执法检查组来到这里，对《中华人民共和国旅游法》实施情况开展检查。"
+  },
+  {
+    "title": "冬日“馋人”小吃背后，有条产业链",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852810.html",
+    "pubDate": "2026-12-16T22:23:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "“卖——冰糖葫芦——”天气一冷，卖冰糖葫芦的商贩就多起来了。糖壳裹着山楂，晶莹透亮，咬下去咔嚓一声。"
+  },
+  {
+    "title": "这届年轻人，为何爱上“手搓”",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852811.html",
+    "pubDate": "2026-12-16T22:23:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "近日，《咬文嚼字》编辑部发布2026年十大流行语，“手搓”一词登上榜单。某网络社交平台还将其确定为年度关键词，相关内容总观看量超70亿次。"
+  },
+  {
+    "title": "理论丨区域国别学助力中国外交学自主知识体系构建",
+    "link": "http://opinion.people.com.cn/n1/2026/1217/c461530-40852808.html",
+    "pubDate": "2026-12-16T22:22:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "中国外交学自主知识体系的构建，是中国特色大国外交实践与自主理论创新的有机统一。当前，这一体系构建面临“如何立足中国实践确立自主框架、以何种路径构建”的重大理论命题。作为目前交叉学科门类中直接服务中国外交的一级学科，区域国别学不仅是中国“知外及外”对外交往实践的学术结晶，而且是中国哲学社会科学自主知识体系构建过程中的重要产物和突出成果。区域国别学能够从服务宗旨、核心概念、研究框架、方法路径、价值理念和具体抓手六个维度，助力中国外交学自主知识体系构建。"
+  },
+  {
+    "title": "汉服“出圈” 产业“扩圈”",
+    "link": "http://finance.people.com.cn/n1/2026/1217/c1004-40852801.html",
+    "pubDate": "2026-12-16T22:22:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "古街巷陌，青砖黛瓦，身着各式汉服的游客往来穿梭……仲冬时节，河南洛阳的汉服产业热度不减，传统服饰正借着文旅东风焕发新生机。"
+  },
+  {
+    "title": "热在衣裳，更热在人心",
+    "link": "http://finance.people.com.cn/n1/2026/1217/c1004-40852802.html",
+    "pubDate": "2026-12-16T22:22:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "在河南洛阳，“以文塑旅、以旅彰文”有了具体模样。汉服“热”，热在衣裳，更热在人心。年轻人穿上的不只是一套汉服，更是对中华优秀传统文化的主动亲近；城市迎来的也不只是流量，更是把文化资源转化为发展动能的机会。"
+  },
+  {
+    "title": "新动能是转型发展的硬实力",
+    "link": "http://finance.people.com.cn/n1/2026/1217/c1004-40852800.html",
+    "pubDate": "2026-12-16T22:22:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "“我国经济处在转型发展的关键时期”——中央经济工作会议作出的这一重大判断，在11月中国经济“成绩单”中再次得到印证。"
+  },
+  {
+    "title": "中国宋庆龄基金会第八届理事会工作综述",
+    "link": "http://politics.people.com.cn/n1/2026/1217/c461001-40852789.html",
+    "pubDate": "2026-12-16T22:21:00.000Z",
+    "category": "Climate",
+    "subheading": "",
+    "firstParagraph": "不同国家的少年儿童同台演奏《茉莉花》，在音乐中体验多元文化交融；香港青少年来到航天发射现场，见证火箭腾空而起；乡村孩子们走进关爱儿童之家，在陪伴与关怀中收获成长……"
+  },
+  {
+    "title": "2026企业高质量发展与社会责任论坛在京举行",
+    "link": "http://finance.people.com.cn/n1/2026/1217/c1004-40852792.html",
+    "pubDate": "2026-12-16T22:21:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "本报北京12月16日电  （记者葛孟超、李君强）12月16日，2026企业高质量发展与社会责任论坛在北京举行，人民日报社有关负责同志、企业负责人等参加论坛。"
+  },
+  {
+    "title": "山东威海：小鱼竿“钓”出百亿元大产业",
+    "link": "http://finance.people.com.cn/n1/2026/1217/c1004-40852797.html",
+    "pubDate": "2026-12-16T22:21:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "上午9点，在位于山东省威海市环翠区张村镇的碳纤维产业园区内，山东环球渔具股份有限公司的生产车间一派繁忙，一支支鱼竿从这里下线，发往海外。"
+  },
+  {
+    "title": "全国累计发放育儿补贴超6000万人次",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852783.html",
+    "pubDate": "2026-12-16T22:20:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "本报杭州12月16日电  （记者陆凡冰）12月16日，全国生育支持工作经验交流会在浙江杭州召开。国家卫生健康委有关负责人在会上介绍，两年来，全国已累计审核发放育儿补贴超6000万人次，群众满意度在95%以上。"
+  },
+  {
+    "title": "评论丨从干部体验送外卖说起",
+    "link": "http://opinion.people.com.cn/n1/2026/1217/c461529-40852784.html",
+    "pubDate": "2026-12-16T22:20:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "近来，多地党委社会工作部、市场监管局等部门的干部体验送外卖。山东滨州，10名青年业务骨干以骑手身份参与配送，14天完成1148单，发现145个问题；河南洛阳，15名机关干部“卧底”送餐，排查食安隐患、倾听骑手诉求……多个省份，干部边跑单边摸底的体验式调研，引发关注。"
+  },
+  {
+    "title": "受灾学校有序恢复教学",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852782.html",
+    "pubDate": "2026-12-16T22:20:00.000Z",
+    "category": "Infrastructure",
+    "subheading": "",
+    "firstParagraph": "12月16日上午，甘肃会宁县翟家所镇九年制学校操场上，183名学生和81名教师整齐列队，注视五星红旗冉冉升起。"
+  },
+  {
+    "title": "浙江慈溪：畅通金融链条 搭建创业舞台",
+    "link": "http://society.people.com.cn/n1/2026/1217/c1008-40852781.html",
+    "pubDate": "2026-12-16T22:20:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "12月中旬，浙江宁波慈溪市匡堰镇的杨梅园里，刘冰洁和农户们在林间整枝、施肥，为来年的工作做好准备。作为“大冰杨梅”巾帼共富工坊负责人，刘冰洁在当地政府、妇联的支持下带动了近200名妇女就业增收。"
+  },
+  {
     "title": "OpenAI基金会拨款2亿美元 应对结核病等问题",
     "link": "https://www.zaobao.com.sg/news/world/story20261217-10165663",
     "pubDate": "2026-12-16T16:27:06.000Z",
@@ -62,133 +318,5 @@
     "category": "Foreign Policy",
     "subheading": "最新",
     "firstParagraph": "（惠灵顿讯）新西兰政府发布史上首份针对网络威胁的指导建议，鼓励民众储备多种必需品物资，以便应对可能发生的大规模网络攻击。"
-  },
-  {
-    "title": "尼泊尔8月严重洪灾致4627人死亡或失踪",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10164983",
-    "pubDate": "2026-12-16T12:40:40.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "尼泊尔国家灾害管理局星期三（12月16日）说，今年8月发生的一场严重洪灾造成4627人死亡或失踪。当局更新了伤亡数据，这场洪灾是这个喜马拉雅山国遭遇的最严重自然灾害之一。"
-  },
-  {
-    "title": "打破闭门传统全程直播 G20成外交真人秀",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10164474",
-    "pubDate": "2026-12-16T11:22:31.000Z",
-    "category": "American Politics",
-    "subheading": "最新",
-    "firstParagraph": "（多拉尔彭博电）美国总统特朗普在自家高尔夫球度假村主办的二十国集团（G20）峰会打破惯例，全程直播正式会议，把峰会变成了一场外交真人秀。"
-  },
-  {
-    "title": "英国拟改革BBC收费制度 所有家庭须缴费",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10164036",
-    "pubDate": "2026-12-16T09:53:26.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "英国首相伯纳姆说，政府计划改革英国广播公司（BBC）的筹资模式，今后所有英国家庭都须缴费，为BBC提供经费。"
-  },
-  {
-    "title": "英国首相伯纳姆改口：不确定是否重返欧盟",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10163987",
-    "pubDate": "2026-12-16T09:48:42.000Z",
-    "category": "Global Economy",
-    "subheading": "最新",
-    "firstParagraph": "英国首相伯纳姆说，他如今已不确定是否希望英国在自己有生之年重新加入欧盟。"
-  },
-  {
-    "title": "美国主场受冷落 G20领导人绕开特朗普",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10163575",
-    "pubDate": "2026-12-16T09:43:49.000Z",
-    "category": "Climate",
-    "subheading": "最新",
-    "firstParagraph": "（多拉尔综合电）二十国集团（G20）峰会在美国总统特朗普主场佛罗里达州南部举行，原本应彰显他在全球事务中的核心地位，但与会领导人却频频绕开特朗普，在美国缺席的情况下展开外交互动并达成协议。"
-  },
-  {
-    "title": "美国纽约机场致命碰撞 两空管员提前下班遭解雇",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10163831",
-    "pubDate": "2026-12-16T09:30:36.000Z",
-    "category": "Infrastructure",
-    "subheading": "最新",
-    "firstParagraph": "美国当局星期二（12月15日）说，今年3月加拿大航空一架客机与一辆消防车在纽约拉瓜迪亚机场发生致命碰撞事故，两名航空交通管制员因在事发前提前下班而遭解雇。"
-  },
-  {
-    "title": "朝鲜再向西部海域发射疑似短程弹道导弹",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10163785",
-    "pubDate": "2026-12-16T09:20:30.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "韩国军方说，朝鲜星期三（12月16日）向西部海域发射多枚不明飞行物。朝鲜前一天宣布计划加强核态势。"
-  },
-  {
-    "title": "韩国央行行长：总部迁离首尔将损害央行独立性",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10163753",
-    "pubDate": "2026-12-16T09:18:33.000Z",
-    "category": "Supply Chain",
-    "subheading": "最新",
-    "firstParagraph": "韩国中央银行行长申铉松星期三（12月16日）警告，将央行总部迁离首尔，将削弱央行的独立性，并损害韩国的国家信誉。"
-  },
-  {
-    "title": "厄尔尼诺加剧亚洲林火 全球火灾碳排反降至24年最低",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10163042",
-    "pubDate": "2026-12-16T08:31:11.000Z",
-    "category": "Climate",
-    "subheading": "最新",
-    "firstParagraph": "（布鲁塞尔/巴黎综合电）欧盟气候监测机构哥白尼说，尽管欧洲、北美和亚洲部分地区野火肆虐，但由于非洲季节性火灾减少，今年全球火灾碳排放量降至24年来最低水平。"
-  },
-  {
-    "title": "涉2010年新西兰矿难 男子落网面对29项误杀控状",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10162818",
-    "pubDate": "2026-12-16T07:27:26.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "新西兰2010年发生导致29人丧生的煤矿爆炸事件，是当地史上最严重工业灾难之一。一名涉案的男子今年刚刚在海外被捕，如今面临29项误杀控状。"
-  },
-  {
-    "title": "特朗普：古巴未来两年将发生“非常积极”变化",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10162118",
-    "pubDate": "2026-12-16T05:30:40.000Z",
-    "category": "Supply Chain",
-    "subheading": "最新",
-    "firstParagraph": "尽管之前曾提出过可能通过军事干预推翻古巴政权，美国总统特朗普在二十国集团（G20）峰会闭幕后说，预计古巴未来两年将发生“非常积极”的变化。"
-  },
-  {
-    "title": "印度东部矿难已致18人遇难 约50人被困",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10161980",
-    "pubDate": "2026-12-16T05:26:27.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "印度东部西孟加拉邦发生煤矿爆炸事故，已造成至少18人遇难，仍有约50名矿工被困井下。"
-  },
-  {
-    "title": "加州失窃卡车内藏逾2亿美元英伟达晶片",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10161862",
-    "pubDate": "2026-12-16T04:25:16.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "美国加利福尼亚州警方在两辆失窃的大型半挂卡车中，寻获总值超过2亿美元（约2.6亿新元）的英伟达晶片。"
-  },
-  {
-    "title": "李在明星期五会特朗普 料聚焦核潜艇与对美投资",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10161632",
-    "pubDate": "2026-12-16T03:39:45.000Z",
-    "category": "Infrastructure",
-    "subheading": "最新",
-    "firstParagraph": "正在出席二十国集团（G20）领导人峰会的韩国总统李在明，将在访问秘鲁后，星期五重返佛罗里达州迈阿密，与美国总统特朗普举行会谈。"
-  },
-  {
-    "title": "IMF批准向阿根廷发放约11.7亿新元借款 促尽早重返国际债市",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10161455",
-    "pubDate": "2026-12-16T03:12:25.000Z",
-    "category": "Infrastructure",
-    "subheading": "最新",
-    "firstParagraph": "国际货币基金组织宣布，将根据现有融资协议，向阿根廷发放约9亿美元（约11.7亿新元）的贷款，并敦促阿根廷在条件允许时，尽快重返国际债券市场。"
-  },
-  {
-    "title": "纽时：闭门听证会上 黄仁勋承认曾与多名外籍女子有染",
-    "link": "https://www.zaobao.com.sg/news/world/story20261216-10160865",
-    "pubDate": "2026-12-16T01:44:00.000Z",
-    "category": "American Politics",
-    "subheading": "最新",
-    "firstParagraph": "（华盛顿综合电）英伟达首席执行长黄仁勋据报在美国国会闭门听证会上，承认曾与更多外籍女性有过婚外情，国会正进一步审视这些关系所带来的国家安全风险。"
   }
 ]
