@@ -1,5 +1,229 @@
 [
   {
+    "title": "Anthropic加强Claude保障措施 限制预训练研究",
+    "link": "https://www.zaobao.com.sg/news/world/story20261219-10177753",
+    "pubDate": "2026-12-19T03:11:33.000Z",
+    "category": "Foreign Policy",
+    "subheading": "最新",
+    "firstParagraph": "美国人工智能（AI）巨头Anthropic说，会加强对AI研究领域使用公司旗下AI助手Claude的各项保障措施；在公司下一代大语言模型Opus中，会禁止进行与“预训练”相关的研究，从而防止AI技术出现难以控制的快速演进。"
+  },
+  {
+    "title": "特朗普：卢特尼克与贝森特已解决对华晶片出口分歧",
+    "link": "https://www.zaobao.com.sg/news/world/story20261219-10177540",
+    "pubDate": "2026-12-19T02:12:20.000Z",
+    "category": "Supply Chain",
+    "subheading": "最新",
+    "firstParagraph": "美国总统特朗普说，商务部长卢特尼克与财政部长贝森特已会晤，并解决了双方在对华出口英伟达高端晶片限制问题上的分歧。"
+  },
+  {
+    "title": "英伟达董事会：获美政府官员保证黄仁勋无国安风险后才复职",
+    "link": "https://www.zaobao.com.sg/news/world/story20261219-10177493",
+    "pubDate": "2026-12-19T02:09:37.000Z",
+    "category": "Supply Chain",
+    "subheading": "最新",
+    "firstParagraph": "英伟达董事会说，特朗普政府高层确认黄仁勋不构成国家安全风险后，英伟达才重新聘用他担任首席执行官。"
+  },
+  {
+    "title": "古特雷斯继任者仍未确定 安理会拟选联合国“看守”秘书长",
+    "link": "https://www.zaobao.com.sg/news/world/story20261219-10177266",
+    "pubDate": "2026-12-19T01:26:33.000Z",
+    "category": "Foreign Policy",
+    "subheading": "最新",
+    "firstParagraph": "据资深外交官透露，联合国安全理事会成员国未能就新任联合国秘书长人选达成共识，现已决定推选一名“看守”秘书长来主持联合国工作。"
+  },
+  {
+    "title": "三部门联合调查组通报尊界V800制动踏板总成支架断裂问题调查结论",
+    "link": "http://finance.people.com.cn/n1/2026/1219/c1004-40854275.html",
+    "pubDate": "2026-12-19T01:06:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，工业和信息化部、中央网信办、市场监管总局（以下统称三部门）联合调查组今天通报调查结论。"
+  },
+  {
+    "title": "舒默：为AI设置“护栏”是美参院民主党优先议程",
+    "link": "https://www.zaobao.com.sg/news/world/story20261219-10177251",
+    "pubDate": "2026-12-19T00:53:08.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "美国参议院候任多数党领袖舒默说，即将重掌国会的民主党会把为人工智能（AI）设置“护栏”列为最高优先事项。"
+  },
+  {
+    "title": "法国政府2027年社保和国家预算案获国会通过",
+    "link": "https://www.zaobao.com.sg/news/world/story20261219-10177228",
+    "pubDate": "2026-12-19T00:15:12.000Z",
+    "category": "Foreign Policy",
+    "subheading": "最新",
+    "firstParagraph": "法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。"
+  },
+  {
+    "title": "特朗普：若韩方不承担更多费用 美军就撤出韩国",
+    "link": "https://www.zaobao.com.sg/news/world/story20261219-10177187",
+    "pubDate": "2026-12-18T23:23:00.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "美国总统特朗普恫言，除非韩国为美军驻留承担更多费用，并消除对美国的贸易顺差，否则美国就从韩国撤军。"
+  },
+  {
+    "title": "特朗普：明年或与朝鲜领导人金正恩会晤",
+    "link": "https://www.zaobao.com.sg/news/world/story20261219-10177176",
+    "pubDate": "2026-12-18T23:02:17.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "美国总统特朗普说，他与朝鲜领导人金正恩可能在明年安排会晤。"
+  },
+  {
+    "title": "传统年画如何走近年轻人的心？",
+    "link": "http://ent.people.com.cn/n1/2026/1219/c1012-40854175.html",
+    "pubDate": "2026-12-18T22:42:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "虎目圆睁的门神、立如芍药的仕女、憨态可掬的抱莲福娃……行走在四川省绵竹市孝德镇年画村，只见青瓦白墙之上，一幅幅墙绘年画浓艳明快、灵动传神，令人赏心悦目。"
+  },
+  {
+    "title": "石峁：从一座石城到一个王国",
+    "link": "http://ent.people.com.cn/n1/2026/1219/c1012-40854169.html",
+    "pubDate": "2026-12-18T22:15:00.000Z",
+    "category": "Climate",
+    "subheading": "",
+    "firstParagraph": "石峁皇城台宫殿南廊道出土的石雕及拓片。　　以上图片均为孙周勇提供"
+  },
+  {
+    "title": "以法治之力守护青藏高原",
+    "link": "http://politics.people.com.cn/n1/2026/1219/c461001-40854161.html",
+    "pubDate": "2026-12-18T22:14:00.000Z",
+    "category": "Climate",
+    "subheading": "",
+    "firstParagraph": "“这是国家电网筑起的‘生命鸟巢’，见证了电网建设从怕鸟、赶鸟，到爱鸟、护鸟的过程。”在青海省生态环境监测中心，工作人员指着大屏幕上的画面，向全国人大常委会执法检查组介绍，“‘生命鸟巢’公益项目10年来累计安装人工鸟巢6000余个，成为生物多样性保护典型案例。”"
+  },
+  {
+    "title": "第十二届国家治理高峰论坛在北京举行",
+    "link": "http://media.people.com.cn/n1/2026/1219/c14677-40854163.html",
+    "pubDate": "2026-12-18T22:14:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "本报北京12月18日电  （张尧）第十二届国家治理高峰论坛12月18日在北京举行，主题为“培育发展新质生产力  做强做优做大实体经济”。"
+  },
+  {
+    "title": "院士讲科普丨这六个大国重器，有新探索",
+    "link": "https://finance.people.com.cn/n1/2026/1219/c1004-40854168.html",
+    "pubDate": "2026-12-18T22:14:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "习近平总书记在国家科学技术奖励大会、两院院士大会、中国科协十一大上强调，一体部署重大工程和重大项目，统筹推进原始创新和关键核心技术攻关。"
+  },
+  {
+    "title": "预计今年底全国发电总装机增长10.5%",
+    "link": "https://finance.people.com.cn/n1/2026/1219/c1004-40854159.html",
+    "pubDate": "2026-12-18T22:13:00.000Z",
+    "category": "Climate",
+    "subheading": "",
+    "firstParagraph": "本报北京12月18日电  （记者王云杉）记者从12月18日召开的2027年全国能源工作会议上获悉：今年以来，我国以强韧性应对强冲击，保障国家能源安全取得新成效。预计到年底，国内油气产量再创历史新高，能源生产总量达到52亿吨标准煤。"
+  },
+  {
+    "title": "评论丨努力培养合格的社会主义建设者和接班人",
+    "link": "http://opinion.people.com.cn/n1/2026/1219/c461529-40854155.html",
+    "pubDate": "2026-12-18T22:13:00.000Z",
+    "category": "Infrastructure",
+    "subheading": "",
+    "firstParagraph": "高校思想政治工作，事关青年扣好人生的第一粒扣子，关系党的事业后继有人。“实施新时代立德树人工程”“努力培养合格的社会主义建设者和接班人”，习近平总书记近日对高校思想政治工作作出重要指示，为新时代高校思想政治工作定基调、明方向。"
+  },
+  {
+    "title": "甘肃会宁攻坚震区村组道路堵点 宁夏西吉组织受灾群众回迁",
+    "link": "http://society.people.com.cn/n1/2026/1219/c1008-40854160.html",
+    "pubDate": "2026-12-18T22:13:00.000Z",
+    "category": "Infrastructure",
+    "subheading": "",
+    "firstParagraph": "12月17日凌晨，甘肃省抗震救灾交通运输保障组启动第四次“零点行动”，集中攻坚震区村组道路通行堵点。截至18日上午8时，已完成会宁县老君坡镇、平头川镇13个村、66个安置点、106公里村组道路的拓宽保畅任务，2000余套活动板房顺利进村。截至18日18时，已搭建板房1780套，入住群众826人。"
+  },
+  {
+    "title": "多部门支持安徽湖北湖南应对低温雨雪冰冻灾害",
+    "link": "http://society.people.com.cn/n1/2026/1219/c1008-40854157.html",
+    "pubDate": "2026-12-18T22:13:00.000Z",
+    "category": "Climate",
+    "subheading": "",
+    "firstParagraph": "本报北京12月18日电  （记者刘温馨、蒋雪鸿、韩鑫）12月18日，国家防灾减灾救灾委员会办公室、应急管理部针对新一轮雨雪冰冻天气影响，在前期调拨1.5万件中央救灾物资基础上，会同国家粮食和物资储备局向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地妥善做好低温雨雪冰冻灾害处置工作，确保灾区群众安全温暖过冬。"
+  },
+  {
+    "title": "青岛西海岸新区暖心服务货运“卡嫂”",
+    "link": "http://society.people.com.cn/n1/2026/1219/c1008-40854156.html",
+    "pubDate": "2026-12-18T22:13:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "李正足与丈夫在山东青岛西海岸新区跑货运。她说，现在的自己更能品味出“足”字的滋味。"
+  },
+  {
+    "title": "中国是维护世界稳定繁荣的中坚力量",
+    "link": "http://world.people.com.cn/n1/2026/1219/c1002-40854149.html",
+    "pubDate": "2026-12-18T22:12:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。在迈阿密3天时间里，习近平主席密集出席一系列重要多双边活动，在峰会上围绕“增长和去监管”“能源富足”“创新”议题发表重要讲话，受到国际舆论高度关注。多国媒体报道认为，在世界经济承压、国际分歧加剧、全球治理变革背景下，中国坚定维护自由贸易，积极推动国际合作，携手各方应对全球性挑战，是维护世界稳定繁荣的中坚力量。"
+  },
+  {
+    "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+    "link": "http://politics.people.com.cn/n1/2026/1219/c1001-40854152.html",
+    "pubDate": "2026-12-18T22:12:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "新华社北京12月18日电  中共中央政治局委员、外交部长王毅18日在北京同塔吉克斯坦外长穆赫里丁举行会谈。"
+  },
+  {
+    "title": "前11月 快递业务收入增速“跑赢”业务量增速",
+    "link": "https://finance.people.com.cn/n1/2026/1219/c1004-40854144.html",
+    "pubDate": "2026-12-18T22:11:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "12月18日，国家邮政局发布数据显示：前11月，快递业务量累计完成1869.9亿件，同比增长3.5%；快递业务收入累计完成1.44万亿元，同比增长6.3%。"
+  },
+  {
+    "title": "雪假连秋假,错峰游带动消费热",
+    "link": "https://finance.people.com.cn/n1/2026/1219/c1004-40854145.html",
+    "pubDate": "2026-12-18T22:11:00.000Z",
+    "category": "Climate",
+    "subheading": "",
+    "firstParagraph": "在新疆乌鲁木齐市白云滑雪场初级雪道上，身着各色雪服的中小学生脚踩雪板穿梭滑行，雪板碾过积雪的声响在山间回荡。"
+  },
+  {
+    "title": "我国首个科考船专用口岸启用",
+    "link": "https://finance.people.com.cn/n1/2026/1219/c1004-40854146.html",
+    "pubDate": "2026-12-18T22:11:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "图为“梦想”号北部码头。　　中国地质调查局青岛海洋地质研究所供图"
+  },
+  {
+    "title": "核电迎来“零碳身份证”",
+    "link": "https://finance.people.com.cn/n1/2026/1219/c1004-40854133.html",
+    "pubDate": "2026-12-18T21:24:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "两部门印发通知，自2027年1月1日起核发核电零碳电力证书——"
+  },
+  {
+    "title": "3张图景看“大国粮仓”担当",
+    "link": "https://finance.people.com.cn/n1/2026/1219/c1004-40854131.html",
+    "pubDate": "2026-12-18T21:23:00.000Z",
+    "category": "Climate",
+    "subheading": "",
+    "firstParagraph": "黑龙江广袤的黑土地已颗粒归仓，海南三亚南繁基地的麦田绿意正铺展，从北到南，沃野之上，一年的收成已落定。"
+  },
+  {
+    "title": "瓦楞原纸期货及期权在上海挂牌上市",
+    "link": "http://finance.people.com.cn/n1/2026/1219/c1004-40854128.html",
+    "pubDate": "2026-12-18T21:21:00.000Z",
+    "category": "Supply Chain",
+    "subheading": "",
+    "firstParagraph": "新华社上海12月18日电（记者陈云富、桑彤）瓦楞原纸期货及期权18日在上海期货交易所挂牌上市。其中，瓦楞原纸期货当日9时挂牌，瓦楞原纸期权当日21时挂牌。瓦楞原纸期货及期权上市后，将与已上市的纸浆、胶版印刷纸期货及期权形成互补，进一步完善造纸产业链风险管理工具。"
+  },
+  {
+    "title": "2026年前三季度分娩镇痛医保基金支出超11亿元",
+    "link": "http://finance.people.com.cn/n1/2026/1219/c1004-40854123.html",
+    "pubDate": "2026-12-18T21:04:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "新华社北京12月18日电（记者彭韵佳）我国医保生育支持政策持续“上新”，全国实现分娩镇痛全面纳入医保。据国家医保局12月18日消息，2026年前三季度全国分娩镇痛项目医保结算达163.10万人次，医保基金支出11.18亿元。"
+  },
+  {
     "title": "加拿大最高法院裁定 警方随机截查车辆违宪",
     "link": "https://www.zaobao.com.sg/news/world/story20261219-10176885",
     "pubDate": "2026-12-18T16:05:44.000Z",
@@ -64,14 +288,6 @@
     "firstParagraph": "（旧金山彭博电）英伟达向海外云计算服务商提出新的合作模式，它将保留美国境外数据中心服务器的所有权，并与云服务商分享收入。"
   },
   {
-    "title": "“看见中国—遇见吉林”中外记者暨海外达人吉林冰雪行在长春启动",
-    "link": "http://jl.people.com.cn/n2/2026/1218/c349771-41783590.html",
-    "pubDate": "2026-12-18T13:35:00.000Z",
-    "category": "Climate",
-    "subheading": "",
-    "firstParagraph": "showPlayer({scriptId: 'q_v_j-s6yc56pajw', videoInfo: [{\n        src: 'https://video.people.cn/upload/vod/user1739759454736028/1797602678561126/39/1797602730082130video.mp4',\n        type: 'video/mp4',\n        label: '高清1080',\n      }], posterUrl: 'https://video.people.cn/userUpload/1739759454736028/1745746534288148/picture/e6642704-0e6b-4362-8217-dc90f380c02b.jpg', hidPlaybackRates: false, disableDownload: true, allowSeek: true, autoPlay: false, width: 800,height: 450,type: 2});"
-  },
-  {
     "title": "韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍",
     "link": "https://www.zaobao.com.sg/news/world/story20261218-10176184",
     "pubDate": "2026-12-18T13:32:03.000Z",
@@ -102,221 +318,5 @@
     "category": "Climate",
     "subheading": "最新",
     "firstParagraph": "（贝赫尔-德拉弗龙特拉法新电）15只北方秃鹮日前在西班牙展翅飞向野外，两名陪伴它们九个月的奥地利女子看着幼鸟离去，流下欣慰的眼泪。"
-  },
-  {
-    "title": "伊朗东部清真寺附近发生枪击案 两死10伤",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10176232",
-    "pubDate": "2026-12-18T12:54:19.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "伊朗东部南呼罗珊省星期五发生枪击事件，造成两人死亡、10人受伤，嫌犯已被捕。"
-  },
-  {
-    "title": "美国72年来首现人口增速放缓 净移民转为负数",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10175103",
-    "pubDate": "2026-12-18T12:44:40.000Z",
-    "category": "American Politics",
-    "subheading": "最新",
-    "firstParagraph": "（华盛顿综合电）最新数据显示，美国迁出人口72年来首次超过迁入人口，导致全国人口总体增速放缓。美国人口普查局星期四（12月17日）发布的数据显示，2025年7月至2026年7月，美国人口增加50万7881人，增幅仅为0.15%。这一增幅还不到前一年增加180万人口的三分之一，增长速度甚至低于冠病疫情期间。美国2024年的净移民达到270万人的高峰，但随着特朗普政府强硬打击移民，这一数字去年急剧下降至130万人，今年更首次转为负数。 人口普查局在声明中说：“由于离开的人数超过迁入的人数，美国的国际净移民数转为负值，净流出达2万8344人，这是数十年来的首次。”长期以来，移民流入有助于抵消生育率下降的影响，但美国总统特朗普过去两年采取的强硬移民管控措施导致被驱逐出境的人数增加，也让有意移民美国的人望而却步。"
-  },
-  {
-    "title": "厦门翔安国际机场即将启用",
-    "link": "http://politics.people.com.cn/n1/2026/1218/c461001-40854105.html",
-    "pubDate": "2026-12-18T12:26:00.000Z",
-    "category": "Infrastructure",
-    "subheading": "",
-    "firstParagraph": "showPlayer({scriptId: 'q_v_j-qi8s5ccwp6a', videoInfo: [{\n    src: 'https://video.people.cn/upload/vod/user1739759454736028/1797596736666117/origin.mp4',\n    type: 'video/mp4',\n    label: '源视频',\n  }],posterUrl: 'https://video.people.cn/userUpload/1739759454736028/1743493901495363/picture/screenshot-20-25-47-929-390474.png', hidPlaybackRates: true, disableDownload: false, allowSeek: true, autoPlay: false, width: 800,height: 450,type: 1});"
-  },
-  {
-    "title": "美国共和党人倒戈 特朗普对爱泼斯坦案否决遭推翻",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10175891",
-    "pubDate": "2026-12-18T11:30:12.000Z",
-    "category": "American Politics",
-    "subheading": "最新",
-    "firstParagraph": "（华盛顿综合电）美国国会以压倒性多数票，推翻总统特朗普对爱泼斯坦相关法案的否决。共和党人倒戈与民主党人联手，让政治影响力下滑的特朗普再遭重创。"
-  },
-  {
-    "title": "印度称加拿大承诺未来15年投资2500亿美元",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10175888",
-    "pubDate": "2026-12-18T11:22:43.000Z",
-    "category": "Supply Chain",
-    "subheading": "最新",
-    "firstParagraph": "印度商业部长戈亚尔说，根据印度与加拿大达成的自由贸易协定，加拿大同意在未来15年内向印度直接投资2500亿美元。"
-  },
-  {
-    "title": "湖南省政协原副主席张灼华严重职务违法被开除公职",
-    "link": "http://society.people.com.cn/n1/2026/1218/c1008-40854077.html",
-    "pubDate": "2026-12-18T11:14:00.000Z",
-    "category": "Infrastructure",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电 经中共中央批准，国家监委对湖南省政协原副主席张灼华严重职务违法问题进行了立案调查。"
-  },
-  {
-    "title": "中国民航局原党组成员、纪检组组长梁潮平严重违纪违法被开除党籍",
-    "link": "http://society.people.com.cn/n1/2026/1218/c1008-40854078.html",
-    "pubDate": "2026-12-18T11:14:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电 经中共中央批准，中央纪委国家监委对中国民用航空局原党组成员、纪检组组长梁潮平严重违纪违法问题进行了立案审查调查。"
-  },
-  {
-    "title": "硅谷前女富豪霍姆斯坚称无罪 指控美国检方隐瞒关键数据",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10175697",
-    "pubDate": "2026-12-18T10:57:03.000Z",
-    "category": "Infrastructure",
-    "subheading": "最新",
-    "firstParagraph": "因欺诈投资者而被判入狱超过11年的美国血液检测公司Theranos创办人兼前首席执行长霍姆斯，向法院提出撤销刑罚的动议，指联邦检察官隐瞒对她的辩护至关重要的证据。"
-  },
-  {
-    "title": "国务院任免国家工作人员",
-    "link": "http://politics.people.com.cn/n1/2026/1218/c1001-40854072.html",
-    "pubDate": "2026-12-18T10:47:00.000Z",
-    "category": "Infrastructure",
-    "subheading": "",
-    "firstParagraph": "任命樊卫东为国家医疗保障局副局长；任命吴小龙为长江水利委员会主任。"
-  },
-  {
-    "title": "第十二届国家治理高峰论坛在北京举行",
-    "link": "http://media.people.com.cn/n1/2026/1218/c14677-40854071.html",
-    "pubDate": "2026-12-18T10:41:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "人民网北京12月18日电（张尧）第十二届国家治理高峰论坛12月18日在北京召开。本届论坛由人民日报社人民论坛杂志社主办，中国电子信息产业发展研究院与《国家治理》杂志社联合承办，广西森合高新科技股份有限公司提供课题支持，主题为“培育发展新质生产力 做强做优做大实体经济”。"
-  },
-  {
-    "title": "澳洲邦迪海滩枪击案调查报告：犹太社群仍面临持续威胁",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10175592",
-    "pubDate": "2026-12-18T10:40:48.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "（悉尼/惠灵顿综合电）澳大利亚皇家委员会星期五（12月18日）公布去年12月悉尼邦迪海滩枪击案的调查报告，认为并无合理依据证明情报失误导致袭击，但澳洲犹太人仍面临“重大且持续”的反犹威胁。"
-  },
-  {
-    "title": "全国超高清频道已达23个",
-    "link": "http://society.people.com.cn/n1/2026/1218/c1008-40854069.html",
-    "pubDate": "2026-12-18T10:27:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社重庆12月18日电（记者田金文、白瀛）天津卫视、辽宁卫视、江西卫视、重庆卫视、贵州卫视4K超高清频道18日正式开播。至此，全国超高清频道已达23个。"
-  },
-  {
-    "title": "许昆林当选中共辽宁省委书记",
-    "link": "http://politics.people.com.cn/n1/2026/1218/c1001-40854063.html",
-    "pubDate": "2026-12-18T09:58:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社沈阳12月18日电 中共辽宁省第十四届委员会第一次全体会议12月18日选举许昆林为省委书记，王新伟、霍步刚为省委副书记，当选为省委常委的还有李忠、李猛、张立林（土家族）、尹丽波（女）、李强、吴春耕、白英（女）、王录卫、王永威。"
-  },
-  {
-    "title": "交通运输部启动低温雨雪冰冻一级防御响应",
-    "link": "http://society.people.com.cn/n1/2026/1218/c1008-40854062.html",
-    "pubDate": "2026-12-18T09:54:00.000Z",
-    "category": "Climate",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电（记者叶昊鸣）记者18日从交通运输部获悉，交通运输部启动低温雨雪冰冻一级防御响应。"
-  },
-  {
-    "title": "英首相拟废除上议院 白金汉宫罕见就政府政策表态",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10175187",
-    "pubDate": "2026-12-18T09:41:54.000Z",
-    "category": "American Politics",
-    "subheading": "最新",
-    "firstParagraph": "英国首相伯纳姆计划废除国会上议院，以民选参议院取而代之。他表明将与英国国王查尔斯三世及各政党合作，推动这项改革。这可能是英国数百年来最重大的宪政改革之一。"
-  },
-  {
-    "title": "前11个月全国一般公共预算收入同比增长4.5%",
-    "link": "http://finance.people.com.cn/n1/2026/1218/c1004-40854061.html",
-    "pubDate": "2026-12-18T09:37:00.000Z",
-    "category": "Supply Chain",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电（记者申铖）财政部12月18日发布数据显示，今年前11个月，全国一般公共预算收入209592亿元，同比增长4.5%。"
-  },
-  {
-    "title": "日本修订国家安保战略 谋求增强持续作战能力",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10174977",
-    "pubDate": "2026-12-18T09:19:48.000Z",
-    "category": "Infrastructure",
-    "subheading": "最新",
-    "firstParagraph": "日本政府正式通过新版“安保三文件”，大幅增加未来五年的防卫预算，着力增强持续作战能力，并将研究是否引进核动力潜艇。不过，备受关注的“无核三原则”维持不变。"
-  },
-  {
-    "title": "新规出台 银行保险机构金融消费投诉处理质效将提升",
-    "link": "http://finance.people.com.cn/n1/2026/1218/c1004-40854058.html",
-    "pubDate": "2026-12-18T09:18:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电（记者张千千）金融监管总局12月18日对外发布《银行保险机构金融消费投诉处理管理办法》，加强全流程管理，提升消费投诉处理质效，推动金融消费纠纷多元化解，切实保护金融消费者合法权益。"
-  },
-  {
-    "title": "解读《“十五五”噪声污染防治行动计划》",
-    "link": "http://society.people.com.cn/n1/2026/1218/c1008-40854053.html",
-    "pubDate": "2026-12-18T09:10:00.000Z",
-    "category": "Climate",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电 题：聚焦噪声扰民 全面改善声环境质量——解读《“十五五”噪声污染防治行动计划》"
-  },
-  {
-    "title": "九部门发布人形机器人产业标准体系建设指南",
-    "link": "http://finance.people.com.cn/n1/2026/1218/c1004-40854047.html",
-    "pubDate": "2026-12-18T08:51:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电（记者周圆）工业和信息化部等九部门18日对外发布《国家人形机器人产业标准体系建设指南（2026版）》，提出到2028年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家，为人形机器人产业高质量发展提供坚实支撑。"
-  },
-  {
-    "title": "美国拟强制晶片商安装定位软件 晶片流入中国须停用",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10174771",
-    "pubDate": "2026-12-18T08:46:24.000Z",
-    "category": "Supply Chain",
-    "subheading": "最新",
-    "firstParagraph": "（华盛顿综合电）美国商务部长卢特尼克说，他的部门正在起草新规，要求晶片制造商在晶片内植入位置追踪软件，一旦相关晶片流入中国，就会被远程触发“停用”指令。"
-  },
-  {
-    "title": "印度煤矿爆炸死亡人数增至42人",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10174350",
-    "pubDate": "2026-12-18T07:57:50.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "印度东部煤矿爆炸事故的死亡人数星期五增至42人。"
-  },
-  {
-    "title": "外交部谈日拟通过新版“安保三文件”",
-    "link": "http://world.people.com.cn/n1/2026/1218/c1002-40854015.html",
-    "pubDate": "2026-12-18T07:46:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电（记者邵艺博、伍岳）据报道，日本政府拟于18日通过新版“安保三文件”。外交部发言人郭嘉昆18日在例行记者会上答问时表示，日本作为《不扩散核武器条约》无核武器缔约国，不接受、不制造、不拥有、不扩散核武器是日方不容辩驳、不可推卸的国际法义务。国际社会将密切关注日方后续行动。"
-  },
-  {
-    "title": "王毅将出席世界人工智能合作组织理事会全体会议",
-    "link": "http://politics.people.com.cn/n1/2026/1218/c1001-40854013.html",
-    "pubDate": "2026-12-18T07:45:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电 外交部发言人12月18日宣布：中共中央政治局委员、外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议。"
-  },
-  {
-    "title": "携手守护湄公河：15年巡航11万公里",
-    "link": "http://yn.people.com.cn/n2/2026/1218/c378439-41783265.html",
-    "pubDate": "2026-12-18T07:36:00.000Z",
-    "category": "Supply Chain",
-    "subheading": "",
-    "firstParagraph": "人民网昆明12月18日电 （记者李发兴）2026年是中老缅泰湄公河联合巡逻执法机制成立15周年。12月18日，记者从云南省人民政府新闻办公室召开的主题新闻发布会上获悉，截至目前，中国、老挝、缅甸、泰国四方累计派出执法人员2.2万余人次，投入执法艇1100余艘次，“零事故”开展全线联合巡逻执法171次，开展水陆联合查缉、分段巡航、联合驻训、实战演练等各类联合执法行动1400余次，巡航总里程超11万公里。曾经险象环生、犯罪高发的航道，已转变为平安航道、友谊航道、合作航道、繁荣航道。"
-  },
-  {
-    "title": "规范交友软件、未成年人直播等 最高法发布典型案例",
-    "link": "http://society.people.com.cn/n1/2026/1218/c1008-40854010.html",
-    "pubDate": "2026-12-18T07:35:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月18日电（记者孙鹏程、刘彤）最高人民法院12月18日发布一批未成年人保护民事公益诉讼典型案例，聚焦交友App、网络直播、朋友圈“表白墙”、练歌房、“互免约拍”等场景治理，强化对未成年人公共利益保护。"
-  },
-  {
-    "title": "从公开恋情到宣布单身 Z世代如何在网上告别前任",
-    "link": "https://www.zaobao.com.sg/news/world/story20261218-10149556",
-    "pubDate": "2026-12-18T07:29:48.000Z",
-    "category": "Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "对习惯在社交媒体记录生活的Z世代而言，结束一段恋情不仅意味着情感告别，更是一场棘手的“数码善后”。"
   }
 ]
