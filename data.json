@@ -1,5 +1,77 @@
 [
   {
+    "title": "法国总统选举提前一周 在劳动节前结束两轮投票",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10199321",
+    "pubDate": "2026-12-23T15:46:07.000Z",
+    "category": "Foreign Policy",
+    "subheading": "最新",
+    "firstParagraph": "法国总统选举提前到2027年4月11日和25日举行，比原定日期早一周。"
+  },
+  {
+    "title": "签或不签？对华AI晶片出口管制法案令特朗普陷两难",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10198260",
+    "pubDate": "2026-12-23T14:31:41.000Z",
+    "category": "Supply Chain",
+    "subheading": "最新",
+    "firstParagraph": "（棕榈滩/华盛顿综合电）美国总统特朗普警告，国会一致通过的对华人工智能（AI）晶片出口管制法案，很可能引发大规模贸易战，但他对是否签署法案仍不置可否。"
+  },
+  {
+    "title": "弹劾大法院院长掀街头抗议 5000大学生市民首尔集会",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10198682",
+    "pubDate": "2026-12-23T14:11:08.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "韩国国会通过大法院（最高法院）院长曹喜大弹劾案后，反对声浪从大学校园蔓延至街头。约5000名大学生及市民星期三在首尔举行联合集会，要求执政党停止对司法机关施压，维护三权分立与民主宪政秩序。"
+  },
+  {
+    "title": "反对弹劾最高法院院长 韩国数千大学生集会抗议",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10198804",
+    "pubDate": "2026-12-23T13:51:56.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "韩国数千名大学生在首尔集会，谴责国会弹劾最高法院院长。"
+  },
+  {
+    "title": "东京晴空塔附近列车脱轨五人受伤 往返成田机场路线延误",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10198676",
+    "pubDate": "2026-12-23T13:45:00.000Z",
+    "category": "Infrastructure",
+    "subheading": "最新",
+    "firstParagraph": "日本东京首都圈的京成电铁押上线星期三上午早高峰时段发生列车脱轨事故，造成五名乘客受伤，所幸未引发大规模恐慌。由于出事路线与通往成田机场的铁道部分重叠，往返东京上野与成田机场站的“成田Sky Access线”也出现延误。"
+  },
+  {
+    "title": "美晶片出口管制法案引欧洲不满 欧盟促磋商不排除反制",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10197941",
+    "pubDate": "2026-12-23T13:20:36.000Z",
+    "category": "Supply Chain",
+    "subheading": "最新",
+    "firstParagraph": "（布鲁塞尔综合电）美国国会通过一揽子法案，拟进一步限制先进晶片及晶片制造设备输往中国，使本已紧张的跨大西洋贸易关系再添摩擦。欧盟批评美方此举损害成员国在出口管制方面的自主决策权，表明已准备好采取必要措施捍卫自身权益，但仍希望通过磋商解决分歧。"
+  },
+  {
+    "title": "特朗普首会艾森科特 两国暂无意立即攻击伊朗",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10197901",
+    "pubDate": "2026-12-23T13:09:30.000Z",
+    "category": "American Politics",
+    "subheading": "最新",
+    "firstParagraph": "（棕榈滩综合讯）美国总统特朗普与以色列新任总理艾森科特举行会晤后表明，两国目前无意攻击伊朗。艾森科特则向伊朗发出严厉警告，若德黑兰动用化学或任何非常规武器，必将付出“沉重代价”。"
+  },
+  {
+    "title": "芬兰空军在领空内击落一架无人机",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10198662",
+    "pubDate": "2026-12-23T13:04:12.000Z",
+    "category": "Foreign Policy",
+    "subheading": "最新",
+    "firstParagraph": "芬兰空军称，在芬兰领空内击落一架疑似无人飞行器的飞行物。"
+  },
+  {
+    "title": "俄节日停火前猛攻乌军工和能源设施",
+    "link": "https://www.zaobao.com.sg/news/world/story20261223-10198608",
+    "pubDate": "2026-12-23T12:46:47.000Z",
+    "category": "Infrastructure",
+    "subheading": "最新",
+    "firstParagraph": "俄罗斯在圣诞节停火前夕对乌克兰军工企业和能源设施等目标发动大规模空袭，并称摧毁乌方800多架无人机。"
+  },
+  {
     "title": "挑战商业情报共享禁令 美情报机构据报联手AI巨头抗衡中国",
     "link": "https://www.zaobao.com.sg/news/world/story20261223-10196648",
     "pubDate": "2026-12-23T12:20:51.000Z",
@@ -56,6 +128,14 @@
     "firstParagraph": "经中共中央批准，中央纪委国家监委对第二十届中央委员，重庆市委原副书记、市政府原市长胡衡华严重违纪违法问题进行了立案审查调查。"
   },
   {
+    "title": "人民网发布《AI重塑内容：2026内容生产与传播趋势观察》",
+    "link": "http://finance.people.com.cn/n1/2026/1223/c1004-40856764.html",
+    "pubDate": "2026-12-23T10:02:00.000Z",
+    "category": "Politics",
+    "subheading": "",
+    "firstParagraph": "人民网北京12月23日电 （记者杜燕飞）在今日举办的“第八届人民网内容科技论坛”上，人民网党委委员、副总裁潘健发布了《AI重塑内容：2026内容生产与传播趋势观察》年度报告（以下简称《报告》）。《报告》由人民网人工智能研究院编制，立足2026年内容产业实践，梳理人工智能（AI）给行业带来的全新变化。北京大学新闻与传播学院院长陈刚教授为《报告》作序指出：这份报告对智能生产新模式的整体把握，是准确而深刻的；对这一变化带来的挑战，也提出了有价值的探讨与分析。"
+  },
+  {
     "title": "SpaceX首次实现“双回收”星舰与助推器 低成本太空发射迈出关键一步",
     "link": "https://www.zaobao.com.sg/news/world/story20261223-10197047",
     "pubDate": "2026-12-23T09:51:31.000Z",
@@ -110,14 +190,6 @@
     "category": "Foreign Policy",
     "subheading": "最新",
     "firstParagraph": "外部研究人员在一份报告中说，美国人工智能（AI）巨头Anthropic旗下AI模型的违规行为，越来越难被发现。"
-  },
-  {
-    "title": "税务部门公告提醒潘张欣等人办理离岸信托个税申报",
-    "link": "https://finance.people.com.cn/n1/2026/1223/c1004-40856712.html",
-    "pubDate": "2026-12-23T08:11:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "新华社北京12月23日电（记者刘开雄、吉宁）北京市税务部门12月23日在其官网发布《税务事项通知书》，提醒潘张欣等5人及时办理离岸信托个人所得税申报事宜。"
   },
   {
     "title": "建设全球OPC创业首选地，上海发布OPC“沪十条”",
@@ -232,14 +304,6 @@
     "firstParagraph": "秘鲁安第斯山区发生严重泥石流灾害，多辆行驶中的汽车被冲入河中，造成至少31人死亡、100多人受伤。这是秘鲁一周内发生的第二起致命山体滑坡灾害。"
   },
   {
-    "title": "朝鲜抨击日本新安保战略 警告日本全境恐成打击目标",
-    "link": "https://www.zaobao.com.sg/news/world/story20261223-10194863",
-    "pubDate": "2026-12-23T03:49:26.000Z",
-    "category": "Supply Chain",
-    "subheading": "最新",
-    "firstParagraph": "朝鲜猛烈抨击日本新国家安全战略，指责日本不计后果地扩充军备，并警告若日本执意加剧区域军事紧张局势，日本全境恐成为朝鲜的打击目标。"
-  },
-  {
     "title": "这次，中华文明的千年长卷被唱成一首歌",
     "link": "http://politics.people.com.cn/n1/2026/1223/c461001-40856566.html",
     "pubDate": "2026-12-23T03:34:00.000Z",
@@ -248,75 +312,11 @@
     "firstParagraph": "showPlayer({scriptId: 'q_v_j-5tiinvbej2q', videoInfo: [{\n    src: 'https://video.people.cn/upload/vod/user1739759454736028/1797996786026245/origin.mp4',\n    type: 'video/mp4',\n    label: '源视频',\n  }],posterUrl: 'https://video.people.cn/userUpload/1739759454736028/1743494274157247/picture/345e8e2d-bcec-43f9-a67e-89d5a28d1aef.jpg', hidPlaybackRates: true, disableDownload: false, allowSeek: true, autoPlay: false, width: 800,height: 450,type: 1});"
   },
   {
-    "title": "美国限数千名索马里难民明年2月中离境",
-    "link": "https://www.zaobao.com.sg/news/world/story20261223-10194743",
-    "pubDate": "2026-12-23T03:05:58.000Z",
-    "category": "American Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "美国特朗普政府宣布，数千名获准以难民身份进入美国的索马里移民，须在明年2月中旬前自愿离境，否则将被驱逐出境。三个权益组织已提出诉讼，指这项措施违反宪法，要求法院阻止政府落实。"
-  },
-  {
-    "title": "美国法院裁定联邦调查局违规使用情报监控计划",
-    "link": "https://www.zaobao.com.sg/news/world/story20261223-10194548",
-    "pubDate": "2026-12-23T02:41:53.000Z",
-    "category": "American Politics",
-    "subheading": "最新",
-    "firstParagraph": "美国参议院表决通过延长一项备受争议的情报监控计划仅一天后，美国情报部门公布法院裁决，显示联邦调查局违反了这项计划的相关规定。"
-  },
-  {
     "title": "2026年首都经济社会发展重点领域成效发布 多项指标实现新突破",
     "link": "http://bj.people.com.cn/n2/2026/1223/c14540-41787433.html",
     "pubDate": "2026-12-23T02:40:00.000Z",
     "category": "Supply Chain",
     "subheading": "",
     "firstParagraph": "人民网北京12月23日电 （记者池梦蕊）12月22日，北京市召开2026年首都经济社会发展重点领域成效新闻发布会。会上，相关部门负责人围绕创新和高技术产业、优化营商环境、南中轴地区和生态涵养区发展等方面介绍全年成效。2026年是“十五五”开局之年，一组组数据勾勒出首都高质量发展的年度轨迹。"
-  },
-  {
-    "title": "全国普法志愿服务规范化建设培训班举办",
-    "link": "http://society.people.com.cn/n1/2026/1223/c1008-40856507.html",
-    "pubDate": "2026-12-23T02:28:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "人民网北京12月23日电 （记者王子锋、梁秋坪）记者从司法部获悉：近日，司法部在中央政法培训学院举办全国普法志愿服务规范化建设培训班，对全国各级各类普法志愿服务者队伍开展第一批集中轮训，推动法治宣传教育工作更好服务经济社会高质量发展，助力建设更高水平的法治中国、平安中国。"
-  },
-  {
-    "title": "美国与巴西达成协议 化解两国大使签证外交风波",
-    "link": "https://www.zaobao.com.sg/news/world/story20261223-10194418",
-    "pubDate": "2026-12-23T02:06:26.000Z",
-    "category": "American Foreign Policy",
-    "subheading": "最新",
-    "firstParagraph": "美国与巴西就两国大使的任命及签证问题达成协议，巴西将正式批准美国驻巴西大使人选佩雷斯的任命，美国则将恢复巴西驻美大使维奥蒂的签证。"
-  },
-  {
-    "title": "何以中国｜雄关承文脉 讲好长城故事",
-    "link": "http://gs.people.com.cn/n2/2026/1223/c183348-41787352.html",
-    "pubDate": "2026-12-23T01:57:00.000Z",
-    "category": "Politics",
-    "subheading": "",
-    "firstParagraph": "“嘉峪关关城东西两门，一门题‘光化’，一门题‘柔远’。”嘉峪关长城研究院黑山岩画文物管理所副所长、研究馆员张晓燕介绍。"
-  },
-  {
-    "title": "美军在古巴附近举行军演 美古紧张局势升温",
-    "link": "https://www.zaobao.com.sg/news/world/story20261223-10194323",
-    "pubDate": "2026-12-23T01:44:45.000Z",
-    "category": "American Politics",
-    "subheading": "最新",
-    "firstParagraph": "美国持续加大对古巴政府的施压力度，美军证实正在古巴附近海域举行军事演习，加剧外界对美国可能采取军事行动推翻古巴政府的猜测。"
-  },
-  {
-    "title": "莆田老街迎“新生”：文脉不断、烟火不散",
-    "link": "http://fj.people.com.cn/n2/2026/1223/c181466-41787270.html",
-    "pubDate": "2026-12-23T01:30:00.000Z",
-    "category": "Infrastructure",
-    "subheading": "",
-    "firstParagraph": "雨后，记者来到位于福建省莆田市荔城区的兴化府历史文化街区，青石板上的水迹尚未完全干透，小巷两侧红砖红瓦的古厝鳞次栉比，燕尾脊在薄雾里勾出隐约起伏的轮廓。这片带有莆仙传统肌理的老街，自明清时起便是城中最繁华的传统商业街区，如今迎来一场“更新”。"
-  },
-  {
-    "title": "河北沧州：何以成为“好人之城”",
-    "link": "http://he.people.com.cn/n2/2026/1223/c192235-41787262.html",
-    "pubDate": "2026-12-23T01:28:00.000Z",
-    "category": "Climate",
-    "subheading": "",
-    "firstParagraph": "蒸笼掀开，一团白气“呼”地涌上来，糊了满窗，面香混着热气直往门缝外钻，灯影里人影晃动，雾气腾腾。凌晨四点，渤海湾畔的夜色还沉甸甸地压着，河北省沧州渤海新区黄骅市“暖心早餐”屋里已是灯火通明。"
   }
 ]
